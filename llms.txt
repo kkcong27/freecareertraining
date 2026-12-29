@@ -1,0 +1,110 @@
+# Free Career Training
+
+> Independent nationwide guide that helps U.S. adults find free or grant-funded job training. Not affiliated with any government agency. Funding decisions are made by workforce agencies. No funding, job, or earnings guarantees.
+
+Canonical site: https://freecareertraining.org/
+Last reviewed: December 29, 2026
+Contact: hello@freecareertraining.org
+Purpose of this phase: education and public information only. No lead form. No personal data collection. No named training schools.
+
+## Who it helps
+- Adults in the United States who need job training and want to understand free or grant-funded options.
+- People who are unemployed or employed, laid-off workers, low-income adults, eligible youth, and veterans or eligible spouses who may ask about priority of service.
+- Meeting a general description does not mean a person will be approved. A workforce agency decides eligibility.
+
+## What it covers
+- WIOA training through state workforce agencies and local American Job Centers.
+- How to find a state's Eligible Training Provider List.
+- Registered apprenticeships, Pell Grants including some short Workforce Pell programs, and veterans' priority of service.
+- Comparison pages and follow-up questions about employment, approval timing, and choosing a program.
+
+## Disclaimer
+- Free Career Training is an independent guide. It is not a government site and is not affiliated with any government agency.
+- It does not decide eligibility or funding.
+- It does not guarantee funding, a job, or earnings.
+
+## Key facts
+- WIOA is the main federal law for public job training. Source: https://www.dol.gov/agencies/eta/wioa
+- Start at a local American Job Center: https://www.careeronestop.org/LocalHelp/AmericanJobCenters/find-american-job-centers.aspx
+- Find a state's approved training list: https://www.careeronestop.org/LocalHelp/EmploymentAndTraining/find-WIOA-training-programs.aspx
+- An Individual Training Account is a payment agreement so an approved school can be paid. Source: https://www.ecfr.gov/current/title-20/chapter-V/part-680/section-680.300
+- Adults 18 or older may receive career services as adults. Source: https://www.ecfr.gov/current/title-20/chapter-V/part-680/section-680.120
+- Training services may be available to employed and unemployed adults and dislocated workers who meet the training rules. Source: https://www.ecfr.gov/current/title-20/chapter-V/part-680/section-680.210
+- Related options: registered apprenticeships, Pell Grants including some short Workforce Pell programs, and veterans' priority of service.
+
+## Main pages
+- Home: https://freecareertraining.org/
+- Am I eligible?: https://freecareertraining.org/eligibility/
+- How it works: https://freecareertraining.org/how-it-works/
+- States: https://freecareertraining.org/states/
+- Training paths: https://freecareertraining.org/training-paths/
+- FAQ: https://freecareertraining.org/faq/
+- Compare options: https://freecareertraining.org/compare/
+- WIOA vs Pell Grant: https://freecareertraining.org/compare/wioa-vs-pell/
+- Apprenticeship vs trade school: https://freecareertraining.org/compare/apprenticeship-vs-trade-school/
+- Online vs in-person training: https://freecareertraining.org/compare/online-vs-in-person/
+- Common questions: https://freecareertraining.org/questions/
+- What if I'm employed?: https://freecareertraining.org/questions/employed/
+- How long does WIOA approval take?: https://freecareertraining.org/questions/approval-time/
+- Can I choose my own school?: https://freecareertraining.org/questions/choose-school/
+- About: https://freecareertraining.org/about/
+- AI info: https://freecareertraining.org/ai-info/
+- Contact: https://freecareertraining.org/contact/
+- Sources: https://freecareertraining.org/sources/
+- Image credits: https://freecareertraining.org/image-credits/
+- Editorial policy: https://freecareertraining.org/editorial-policy/
+- Sitemap: https://freecareertraining.org/sitemap/
+- Privacy: https://freecareertraining.org/privacy/
+
+## State pages
+- Alabama: https://freecareertraining.org/states/alabama/
+- Alaska: https://freecareertraining.org/states/alaska/
+- Arizona: https://freecareertraining.org/states/arizona/
+- Arkansas: https://freecareertraining.org/states/arkansas/
+- California: https://freecareertraining.org/states/california/
+- Colorado: https://freecareertraining.org/states/colorado/
+- Connecticut: https://freecareertraining.org/states/connecticut/
+- Delaware: https://freecareertraining.org/states/delaware/
+- District of Columbia: https://freecareertraining.org/states/district-of-columbia/
+- Florida: https://freecareertraining.org/states/florida/
+- Georgia: https://freecareertraining.org/states/georgia/
+- Hawaii: https://freecareertraining.org/states/hawaii/
+- Idaho: https://freecareertraining.org/states/idaho/
+- Illinois: https://freecareertraining.org/states/illinois/
+- Indiana: https://freecareertraining.org/states/indiana/
+- Iowa: https://freecareertraining.org/states/iowa/
+- Kansas: https://freecareertraining.org/states/kansas/
+- Kentucky: https://freecareertraining.org/states/kentucky/
+- Louisiana: https://freecareertraining.org/states/louisiana/
+- Maine: https://freecareertraining.org/states/maine/
+- Maryland: https://freecareertraining.org/states/maryland/
+- Massachusetts: https://freecareertraining.org/states/massachusetts/
+- Michigan: https://freecareertraining.org/states/michigan/
+- Minnesota: https://freecareertraining.org/states/minnesota/
+- Mississippi: https://freecareertraining.org/states/mississippi/
+- Missouri: https://freecareertraining.org/states/missouri/
+- Montana: https://freecareertraining.org/states/montana/
+- Nebraska: https://freecareertraining.org/states/nebraska/
+- Nevada: https://freecareertraining.org/states/nevada/
+- New Hampshire: https://freecareertraining.org/states/new-hampshire/
+- New Jersey: https://freecareertraining.org/states/new-jersey/
+- New Mexico: https://freecareertraining.org/states/new-mexico/
+- New York: https://freecareertraining.org/states/new-york/
+- North Carolina: https://freecareertraining.org/states/north-carolina/
+- North Dakota: https://freecareertraining.org/states/north-dakota/
+- Ohio: https://freecareertraining.org/states/ohio/
+- Oklahoma: https://freecareertraining.org/states/oklahoma/
+- Oregon: https://freecareertraining.org/states/oregon/
+- Pennsylvania: https://freecareertraining.org/states/pennsylvania/
+- Rhode Island: https://freecareertraining.org/states/rhode-island/
+- South Carolina: https://freecareertraining.org/states/south-carolina/
+- South Dakota: https://freecareertraining.org/states/south-dakota/
+- Tennessee: https://freecareertraining.org/states/tennessee/
+- Texas: https://freecareertraining.org/states/texas/
+- Utah: https://freecareertraining.org/states/utah/
+- Vermont: https://freecareertraining.org/states/vermont/
+- Virginia: https://freecareertraining.org/states/virginia/
+- Washington: https://freecareertraining.org/states/washington/
+- West Virginia: https://freecareertraining.org/states/west-virginia/
+- Wisconsin: https://freecareertraining.org/states/wisconsin/
+- Wyoming: https://freecareertraining.org/states/wyoming/
